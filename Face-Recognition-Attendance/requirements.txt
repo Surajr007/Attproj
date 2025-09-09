@@ -1,0 +1,11 @@
+opencv-python
+opencv-contrib-python
+numpy
+pandas
+pillow
+pyttsx3
+mediapipe
+cvzone
+flask            # if you plan a dashboard
+pytest
+flake8
